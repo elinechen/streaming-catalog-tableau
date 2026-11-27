@@ -35,10 +35,10 @@ python3 -m unittest discover -s tests
 
 Use `python3 prepare_data.py --source /path/to/v5.zip` if you have the original v5 ZIP or CSV locally. The extraction verifies the CSV’s SHA-256 against the pinned version. The script checks title keys, trims and deduplicates comma-separated labels, retains missing associations and writes a deterministic table with a row per title–country–genre association. It also writes `data/validation.json` with unfiltered validation totals, period bounds and ranked counts. The original synthetic demo CSV is retained under `tests/fixtures/` for regression tests and is independent of the live dashboard data.
 
-## Academic work and AI-assisted portfolio refinement
+## Project Background & Development
 
-**Original CMU work.** I designed and presented an individual Tableau dashboard at Carnegie Mellon University to explore catalog content by country, format, genre, and release year. The archived workbook and walkthrough document that work.
+Originally developed as an individual visualization project at Carnegie Mellon University, this dashboard explores streaming catalog composition across country associations, content formats, genres, and release-year cohorts.
 
-**AI-assisted V2.** This edition adapted a separate copy of the known-working corrected workbook. The executive layout, filter controls, data pipeline, validation tests, and findings from the pinned public snapshot were assembled for this edition.
+The portfolio edition builds on the original analytical framework with refined metric definitions, an executive dashboard design, a reproducible Python data pipeline, and interactive filtering.
 
-**AI-assisted V2.1.** This visual refinement widens the genre headers, standardizes chart spacing, and centers the four KPI cards. The trend marks show tooltips with exact values, and a display calculation labels each filtered series at its first visible point, a representative peak, and its last visible point. The analytical metrics, date range, data preparation, and filters are unchanged by this visual pass.
+AI tools assisted with the portfolio redesign, Python implementation, and automated testing. The final dashboard was reviewed, refined, and validated through hands-on testing in Tableau Desktop.
