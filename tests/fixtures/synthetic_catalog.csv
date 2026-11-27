@@ -1,0 +1,169 @@
+Genre,Country,show_id,type,release_year
+Drama,United States,SYN-001,Movie,2018
+Comedy,United States,SYN-001,Movie,2018
+Drama,Japan,SYN-001,Movie,2018
+Comedy,Japan,SYN-001,Movie,2018
+Comedy,United States,SYN-002,Movie,2018
+Documentary,United States,SYN-003,Movie,2018
+Mystery,United States,SYN-003,Movie,2018
+Adventure,Japan,SYN-004,Movie,2018
+Adventure,Canada,SYN-004,Movie,2018
+Science Fiction,Japan,SYN-005,Movie,2018
+Drama,Japan,SYN-005,Movie,2018
+Drama,Japan,SYN-006,Movie,2018
+Documentary,Canada,SYN-007,Movie,2018
+Mystery,Canada,SYN-007,Movie,2018
+Documentary,Taiwan,SYN-007,Movie,2018
+Mystery,Taiwan,SYN-007,Movie,2018
+Mystery,Canada,SYN-008,Movie,2018
+Adventure,Canada,SYN-008,Movie,2018
+Adventure,Canada,SYN-009,Movie,2018
+Science Fiction,Canada,SYN-009,Movie,2018
+Drama,Taiwan,SYN-010,Movie,2018
+Drama,United States,SYN-010,Movie,2018
+Comedy,Taiwan,SYN-011,Movie,2018
+Documentary,Taiwan,SYN-011,Movie,2018
+Documentary,Taiwan,SYN-012,Movie,2018
+Adventure,United States,SYN-013,Movie,2018
+Science Fiction,United States,SYN-013,Movie,2018
+Adventure,Japan,SYN-013,Movie,2018
+Science Fiction,Japan,SYN-013,Movie,2018
+Science Fiction,United States,SYN-014,Movie,2018
+Drama,United States,SYN-015,TV Show,2018
+Comedy,United States,SYN-015,TV Show,2018
+Documentary,Japan,SYN-016,TV Show,2018
+Documentary,Canada,SYN-016,TV Show,2018
+Mystery,Japan,SYN-017,TV Show,2018
+Adventure,Japan,SYN-017,TV Show,2018
+Adventure,Japan,SYN-018,TV Show,2018
+Drama,Canada,SYN-019,TV Show,2018
+Comedy,Canada,SYN-019,TV Show,2018
+Drama,Taiwan,SYN-019,TV Show,2018
+Comedy,Taiwan,SYN-019,TV Show,2018
+Comedy,Canada,SYN-020,TV Show,2018
+Mystery,Taiwan,SYN-021,Movie,2019
+Science Fiction,Taiwan,SYN-021,Movie,2019
+Mystery,Japan,SYN-021,Movie,2019
+Science Fiction,Japan,SYN-021,Movie,2019
+Science Fiction,United States,SYN-022,Movie,2019
+Drama,United States,SYN-023,Movie,2019
+Documentary,United States,SYN-023,Movie,2019
+Comedy,United States,SYN-024,Movie,2019
+Comedy,Canada,SYN-024,Movie,2019
+Mystery,Japan,SYN-025,Movie,2019
+Science Fiction,Japan,SYN-025,Movie,2019
+Adventure,Japan,SYN-026,Movie,2019
+Science Fiction,Japan,SYN-027,Movie,2019
+Comedy,Japan,SYN-027,Movie,2019
+Science Fiction,Taiwan,SYN-027,Movie,2019
+Comedy,Taiwan,SYN-027,Movie,2019
+Comedy,Canada,SYN-028,Movie,2019
+Mystery,Canada,SYN-028,Movie,2019
+Documentary,Canada,SYN-029,Movie,2019
+Adventure,Canada,SYN-029,Movie,2019
+Mystery,Canada,SYN-030,Movie,2019
+Mystery,United States,SYN-030,Movie,2019
+Science Fiction,Taiwan,SYN-031,Movie,2019
+Comedy,Taiwan,SYN-031,Movie,2019
+Drama,Taiwan,SYN-032,Movie,2019
+Comedy,Taiwan,SYN-033,Movie,2019
+Mystery,Taiwan,SYN-033,Movie,2019
+Comedy,Japan,SYN-033,Movie,2019
+Mystery,Japan,SYN-033,Movie,2019
+Mystery,United States,SYN-034,TV Show,2019
+Adventure,United States,SYN-035,TV Show,2019
+Drama,United States,SYN-035,TV Show,2019
+Science Fiction,United States,SYN-036,TV Show,2019
+Science Fiction,Canada,SYN-036,TV Show,2019
+Comedy,Japan,SYN-037,TV Show,2019
+Mystery,Japan,SYN-037,TV Show,2019
+Documentary,Japan,SYN-038,TV Show,2019
+Mystery,Japan,SYN-039,TV Show,2019
+Science Fiction,Japan,SYN-039,TV Show,2019
+Mystery,Taiwan,SYN-039,TV Show,2019
+Science Fiction,Taiwan,SYN-039,TV Show,2019
+Science Fiction,Canada,SYN-040,TV Show,2019
+Comedy,Taiwan,SYN-041,Movie,2020
+Adventure,Taiwan,SYN-041,Movie,2020
+Comedy,Canada,SYN-041,Movie,2020
+Adventure,Canada,SYN-041,Movie,2020
+Documentary,Taiwan,SYN-042,Movie,2020
+Adventure,United States,SYN-043,Movie,2020
+Comedy,United States,SYN-043,Movie,2020
+Science Fiction,United States,SYN-044,Movie,2020
+Science Fiction,Taiwan,SYN-044,Movie,2020
+Drama,United States,SYN-045,Movie,2020
+Mystery,United States,SYN-045,Movie,2020
+Documentary,Japan,SYN-046,Movie,2020
+Mystery,Japan,SYN-047,Movie,2020
+Drama,Japan,SYN-047,Movie,2020
+Mystery,United States,SYN-047,Movie,2020
+Drama,United States,SYN-047,Movie,2020
+Adventure,Japan,SYN-048,Movie,2020
+Comedy,Japan,SYN-048,Movie,2020
+Drama,Canada,SYN-049,Movie,2020
+Mystery,Canada,SYN-049,Movie,2020
+Comedy,Canada,SYN-050,Movie,2020
+Comedy,Japan,SYN-050,Movie,2020
+Documentary,Canada,SYN-051,Movie,2020
+Science Fiction,Canada,SYN-051,Movie,2020
+Adventure,Taiwan,SYN-052,TV Show,2020
+Science Fiction,Taiwan,SYN-053,TV Show,2020
+Documentary,Taiwan,SYN-053,TV Show,2020
+Science Fiction,Canada,SYN-053,TV Show,2020
+Documentary,Canada,SYN-053,TV Show,2020
+Drama,Taiwan,SYN-054,TV Show,2020
+Documentary,United States,SYN-055,TV Show,2020
+Science Fiction,United States,SYN-055,TV Show,2020
+Mystery,United States,SYN-056,TV Show,2020
+Mystery,Taiwan,SYN-056,TV Show,2020
+Adventure,United States,SYN-057,TV Show,2020
+Comedy,United States,SYN-057,TV Show,2020
+Drama,Japan,SYN-058,TV Show,2020
+Comedy,Japan,SYN-059,TV Show,2020
+Adventure,Japan,SYN-059,TV Show,2020
+Comedy,United States,SYN-059,TV Show,2020
+Adventure,United States,SYN-059,TV Show,2020
+Documentary,Japan,SYN-060,TV Show,2020
+Science Fiction,Taiwan,SYN-061,Movie,2021
+Mystery,Taiwan,SYN-061,Movie,2021
+Science Fiction,United States,SYN-061,Movie,2021
+Mystery,United States,SYN-061,Movie,2021
+Drama,Taiwan,SYN-062,Movie,2021
+Comedy,Taiwan,SYN-063,Movie,2021
+Science Fiction,Taiwan,SYN-063,Movie,2021
+Mystery,United States,SYN-064,Movie,2021
+Mystery,Japan,SYN-064,Movie,2021
+Adventure,United States,SYN-065,Movie,2021
+Documentary,United States,SYN-065,Movie,2021
+Science Fiction,United States,SYN-066,Movie,2021
+Comedy,Japan,SYN-067,Movie,2021
+Science Fiction,Japan,SYN-067,Movie,2021
+Comedy,Canada,SYN-067,Movie,2021
+Science Fiction,Canada,SYN-067,Movie,2021
+Documentary,Japan,SYN-068,Movie,2021
+Drama,Japan,SYN-068,Movie,2021
+Mystery,Japan,SYN-069,TV Show,2021
+Comedy,Japan,SYN-069,TV Show,2021
+Science Fiction,Canada,SYN-070,TV Show,2021
+Science Fiction,Taiwan,SYN-070,TV Show,2021
+Drama,Canada,SYN-071,TV Show,2021
+Adventure,Canada,SYN-071,TV Show,2021
+Comedy,Canada,SYN-072,TV Show,2021
+Mystery,Taiwan,SYN-073,TV Show,2021
+Comedy,Taiwan,SYN-073,TV Show,2021
+Mystery,United States,SYN-073,TV Show,2021
+Comedy,United States,SYN-073,TV Show,2021
+Adventure,Taiwan,SYN-074,TV Show,2021
+Science Fiction,Taiwan,SYN-075,TV Show,2021
+Mystery,Taiwan,SYN-075,TV Show,2021
+Comedy,United States,SYN-076,TV Show,2021
+Comedy,Japan,SYN-076,TV Show,2021
+Documentary,United States,SYN-077,TV Show,2021
+Drama,United States,SYN-077,TV Show,2021
+Mystery,United States,SYN-078,TV Show,2021
+Science Fiction,Japan,SYN-079,TV Show,2021
+Mystery,Japan,SYN-079,TV Show,2021
+Science Fiction,Canada,SYN-079,TV Show,2021
+Mystery,Canada,SYN-079,TV Show,2021
+Drama,Japan,SYN-080,TV Show,2021

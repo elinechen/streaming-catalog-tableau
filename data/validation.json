@@ -1,0 +1,356 @@
+{
+  "source_csv_sha256": "df1f4ad2027a5a14c3a33932ef0d4054565ff88adf92b7f263601b70fdc6f3f3",
+  "titles": 8807,
+  "association_rows": 23749,
+  "formats": {
+    "Movie": 6131,
+    "TV Show": 2676
+  },
+  "countries": 122,
+  "genres": 42,
+  "release_year_min": 1925,
+  "release_year_max": 2021,
+  "date_added_min": "2008-01-01",
+  "date_added_max": "2021-09-25",
+  "undated_titles": 10,
+  "titles_without_country": 831,
+  "multiple_country_titles": 1315,
+  "multiple_genre_titles": 6787,
+  "top_countries": [
+    [
+      "United States",
+      3690
+    ],
+    [
+      "India",
+      1046
+    ],
+    [
+      "United Kingdom",
+      806
+    ],
+    [
+      "Canada",
+      445
+    ],
+    [
+      "France",
+      393
+    ],
+    [
+      "Japan",
+      318
+    ],
+    [
+      "Spain",
+      232
+    ],
+    [
+      "South Korea",
+      231
+    ]
+  ],
+  "top_genres": [
+    [
+      "International Movies",
+      2752
+    ],
+    [
+      "Dramas",
+      2427
+    ],
+    [
+      "Comedies",
+      1674
+    ],
+    [
+      "International TV Shows",
+      1351
+    ],
+    [
+      "Documentaries",
+      869
+    ],
+    [
+      "Action & Adventure",
+      859
+    ],
+    [
+      "TV Dramas",
+      763
+    ],
+    [
+      "Independent Movies",
+      756
+    ]
+  ],
+  "release_cohorts": {
+    "1925": {
+      "TV Show": 1
+    },
+    "1942": {
+      "Movie": 2
+    },
+    "1943": {
+      "Movie": 3
+    },
+    "1944": {
+      "Movie": 3
+    },
+    "1945": {
+      "TV Show": 1,
+      "Movie": 3
+    },
+    "1946": {
+      "Movie": 1,
+      "TV Show": 1
+    },
+    "1947": {
+      "Movie": 1
+    },
+    "1954": {
+      "Movie": 2
+    },
+    "1955": {
+      "Movie": 3
+    },
+    "1956": {
+      "Movie": 2
+    },
+    "1958": {
+      "Movie": 3
+    },
+    "1959": {
+      "Movie": 1
+    },
+    "1960": {
+      "Movie": 4
+    },
+    "1961": {
+      "Movie": 1
+    },
+    "1962": {
+      "Movie": 3
+    },
+    "1963": {
+      "Movie": 1,
+      "TV Show": 1
+    },
+    "1964": {
+      "Movie": 2
+    },
+    "1965": {
+      "Movie": 2
+    },
+    "1966": {
+      "Movie": 1
+    },
+    "1967": {
+      "Movie": 4,
+      "TV Show": 1
+    },
+    "1968": {
+      "Movie": 3
+    },
+    "1969": {
+      "Movie": 2
+    },
+    "1970": {
+      "Movie": 2
+    },
+    "1971": {
+      "Movie": 5
+    },
+    "1972": {
+      "Movie": 4,
+      "TV Show": 1
+    },
+    "1973": {
+      "Movie": 10
+    },
+    "1974": {
+      "TV Show": 1,
+      "Movie": 6
+    },
+    "1975": {
+      "Movie": 7
+    },
+    "1976": {
+      "Movie": 9
+    },
+    "1977": {
+      "Movie": 6,
+      "TV Show": 1
+    },
+    "1978": {
+      "Movie": 7
+    },
+    "1979": {
+      "Movie": 10,
+      "TV Show": 1
+    },
+    "1980": {
+      "Movie": 11
+    },
+    "1981": {
+      "Movie": 12,
+      "TV Show": 1
+    },
+    "1982": {
+      "Movie": 17
+    },
+    "1983": {
+      "Movie": 11
+    },
+    "1984": {
+      "Movie": 12
+    },
+    "1985": {
+      "Movie": 9,
+      "TV Show": 1
+    },
+    "1986": {
+      "Movie": 11,
+      "TV Show": 2
+    },
+    "1987": {
+      "Movie": 8
+    },
+    "1988": {
+      "Movie": 16,
+      "TV Show": 2
+    },
+    "1989": {
+      "Movie": 15,
+      "TV Show": 1
+    },
+    "1990": {
+      "Movie": 19,
+      "TV Show": 3
+    },
+    "1991": {
+      "Movie": 16,
+      "TV Show": 1
+    },
+    "1992": {
+      "TV Show": 3,
+      "Movie": 20
+    },
+    "1993": {
+      "Movie": 24,
+      "TV Show": 4
+    },
+    "1994": {
+      "TV Show": 2,
+      "Movie": 20
+    },
+    "1995": {
+      "Movie": 23,
+      "TV Show": 2
+    },
+    "1996": {
+      "Movie": 21,
+      "TV Show": 3
+    },
+    "1997": {
+      "Movie": 34,
+      "TV Show": 4
+    },
+    "1998": {
+      "Movie": 32,
+      "TV Show": 4
+    },
+    "1999": {
+      "Movie": 32,
+      "TV Show": 7
+    },
+    "2000": {
+      "Movie": 33,
+      "TV Show": 4
+    },
+    "2001": {
+      "Movie": 40,
+      "TV Show": 5
+    },
+    "2002": {
+      "Movie": 44,
+      "TV Show": 7
+    },
+    "2003": {
+      "Movie": 51,
+      "TV Show": 10
+    },
+    "2004": {
+      "Movie": 55,
+      "TV Show": 9
+    },
+    "2005": {
+      "Movie": 67,
+      "TV Show": 13
+    },
+    "2006": {
+      "Movie": 82,
+      "TV Show": 14
+    },
+    "2007": {
+      "Movie": 74,
+      "TV Show": 14
+    },
+    "2008": {
+      "Movie": 113,
+      "TV Show": 23
+    },
+    "2009": {
+      "Movie": 118,
+      "TV Show": 34
+    },
+    "2010": {
+      "Movie": 154,
+      "TV Show": 40
+    },
+    "2011": {
+      "Movie": 145,
+      "TV Show": 40
+    },
+    "2012": {
+      "Movie": 173,
+      "TV Show": 64
+    },
+    "2013": {
+      "Movie": 225,
+      "TV Show": 63
+    },
+    "2014": {
+      "TV Show": 88,
+      "Movie": 264
+    },
+    "2015": {
+      "TV Show": 162,
+      "Movie": 398
+    },
+    "2016": {
+      "TV Show": 244,
+      "Movie": 658
+    },
+    "2017": {
+      "Movie": 767,
+      "TV Show": 265
+    },
+    "2018": {
+      "TV Show": 380,
+      "Movie": 767
+    },
+    "2019": {
+      "TV Show": 397,
+      "Movie": 633
+    },
+    "2020": {
+      "Movie": 517,
+      "TV Show": 436
+    },
+    "2021": {
+      "TV Show": 315,
+      "Movie": 277
+    }
+  }
+}

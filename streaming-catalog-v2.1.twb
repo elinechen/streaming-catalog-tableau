@@ -1,0 +1,1711 @@
+<?xml version='1.0' encoding='utf-8'?>
+<workbook xmlns:user="http://www.tableausoftware.com/xml/user" original-version="18.1" source-build="2024.3.3 (20243.25.0114.1153)" source-platform="win" version="18.1">
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name="ui.encoding.shelf.height" value="24" />
+    <preference name="ui.shelf.height" value="26" />
+  </preferences>
+  <datasources>
+    <datasource caption="Historical catalog (Kaggle v5)" inline="true" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" version="18.1">
+      <connection class="federated">
+        <named-connections>
+          <named-connection caption="Historical catalog (Kaggle v5)" name="textscan.0jherug0s5tt2e12urqzt0jr26zx">
+            <connection class="textscan" directory="data" filename="catalog_associations.csv" />
+          </named-connection>
+        </named-connections>
+        <relation connection="textscan.0jherug0s5tt2e12urqzt0jr26zx" name="catalog_associations.csv" table="[catalog_associations#csv]" type="table">
+          <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+            <column datatype="string" name="Country" ordinal="0" />
+            <column datatype="string" name="Genre" ordinal="1" />
+            <column datatype="string" name="show_id" ordinal="2" />
+            <column datatype="string" name="type" ordinal="3" />
+            <column datatype="integer" name="release_year" ordinal="4" />
+            <column datatype="string" name="Known Country" ordinal="5" />
+            <column datatype="string" name="movie_id" ordinal="6" />
+            <column datatype="string" name="tv_id" ordinal="7" />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class="capability">
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype="string" name="character-set">"UTF-8"</attribute>
+              <attribute datatype="string" name="collation">"en_US"</attribute>
+              <attribute datatype="string" name="field-delimiter">","</attribute>
+              <attribute datatype="string" name="header-row">"true"</attribute>
+              <attribute datatype="string" name="locale">"en_US"</attribute>
+              <attribute datatype="string" name="single-char">""</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>false</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Genre</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Genre]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>Genre</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>false</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>show_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[show_id]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>show_id</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>false</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[type]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>type</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>false</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>release_year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[release_year]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>release_year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>false</contains-null>
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>Known Country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Known Country]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>Known Country</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>movie_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[movie_id]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>movie_id</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+          <metadata-record class="column">
+            <remote-name>tv_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[tv_id]</local-name>
+            <parent-name>[catalog_associations.csv]</parent-name>
+            <remote-alias>tv_id</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag="0" name="LEN_RUS" />
+            <object-id>[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled="yes" />
+      <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+      <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+      <column caption="catalog_associations.csv" datatype="table" name="[__tableau_internal_object_id__].[catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D]" role="measure" type="quantitative" />
+      <column caption="Release Year" datatype="integer" name="[release_year]" role="dimension" type="ordinal" />
+      <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+      <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+      <column datatype="string" name="[Known Country]" role="dimension" type="nominal" />
+      <column datatype="string" name="[movie_id]" role="dimension" type="nominal" caption="Movie title ID" />
+      <column datatype="string" name="[tv_id]" role="dimension" type="nominal" caption="TV show title ID" />
+      <column caption="Selected cohort labels" datatype="integer" name="[Calculation_8927346621587201]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="IF COUNTD([show_id]) &gt; 0 AND (MIN([release_year]) = WINDOW_MIN(IF COUNTD([show_id]) &gt; 0 THEN MIN([release_year]) END) OR MIN([release_year]) = WINDOW_MAX(IF COUNTD([show_id]) &gt; 0 THEN MIN([release_year]) END) OR RANK_UNIQUE(COUNTD([show_id]), 'desc') = 1) THEN COUNTD([show_id]) END" />
+      </column>
+      <layout dim-ordering="alphabetic" measure-ordering="alphabetic" show-structure="true" />
+      <style>
+        <style-rule element="mark">
+          <encoding attr="color" field="[none:type:nk]" type="palette">
+            <map to="#122948">
+              <bucket>"Movie"</bucket>
+            </map>
+            <map to="#397D7C">
+              <bucket>"TV Show"</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <object-graph>
+        <objects>
+          <object caption="catalog_associations.csv" id="catalog_associations.csv_CF9E9F5C29E2473C91710FE5BD062E4D">
+            <properties context="">
+              <relation connection="textscan.0jherug0s5tt2e12urqzt0jr26zx" name="catalog_associations.csv" table="[catalog_associations#csv]" type="table">
+                <columns character-set="UTF-8" header="yes" locale="en_US" separator=",">
+                  <column datatype="string" name="Country" ordinal="0" />
+                  <column datatype="string" name="Genre" ordinal="1" />
+                  <column datatype="string" name="show_id" ordinal="2" />
+                  <column datatype="string" name="type" ordinal="3" />
+                  <column datatype="integer" name="release_year" ordinal="4" />
+                  <column datatype="string" name="Known Country" ordinal="5" />
+                  <column datatype="string" name="movie_id" ordinal="6" />
+                  <column datatype="string" name="tv_id" ordinal="7" />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+      <datasources>
+        <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+      </datasources>
+      <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+        <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+        <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+        <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+        <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+        <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+        <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+      </datasource-dependencies>
+      <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+        <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+      </filter>
+      <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+        <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+      </filter>
+      <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+        <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name="Total titles">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+            <column-instance column="[show_id]" name="[ctd:show_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+            <format attr="text-align" value="center" />
+            <format attr="vertical-align" value="middle" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">Total titles</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="30" fontalignment="1">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{B89A9156-60F3-5150-B8E6-2D30227D3729}" />
+    </worksheet>
+    <worksheet name="Movies">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column datatype="string" name="[movie_id]" role="dimension" type="nominal" caption="Movie title ID" />
+            <column-instance column="[movie_id]" name="[ctd:movie_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+            <format attr="text-align" value="center" />
+            <format attr="vertical-align" value="middle" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:movie_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">Movies</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:movie_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="30" fontalignment="1">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:movie_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{015F6589-8AB9-5D81-95F4-D0CCE8F4528C}" />
+    </worksheet>
+    <worksheet name="TV shows">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column datatype="string" name="[tv_id]" role="dimension" type="nominal" caption="TV show title ID" />
+            <column-instance column="[tv_id]" name="[ctd:tv_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+            <format attr="text-align" value="center" />
+            <format attr="vertical-align" value="middle" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:tv_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">TV shows</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:tv_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="30" fontalignment="1">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:tv_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{C0999FA6-2889-5A4B-9B4A-40B7D842A6BD}" />
+    </worksheet>
+    <worksheet name="Countries represented">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column datatype="string" name="[Known Country]" role="dimension" type="nominal" />
+            <column-instance column="[Known Country]" name="[ctd:Known Country:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#E7EFF5" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+            <format attr="text-align" value="center" />
+            <format attr="vertical-align" value="middle" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Text" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:Known Country:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">Countries represented</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:Known Country:qk]&gt; country labels</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="30" fontalignment="1">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:Known Country:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid="{50733E9B-A0ED-5FEA-A6E8-54F4ED4C5520}" />
+    </worksheet>
+    <worksheet name="Countries · Ranked">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+            <column-instance column="[show_id]" name="[ctd:show_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Known Country]" role="dimension" type="nominal" />
+            <column-instance column="[Known Country]" name="[none:Known Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Known Country:nk]">
+            <groupfilter function="except" user:ui-domain="database" user:ui-enumeration="exclusive" user:ui-marker="enumerate">
+              <groupfilter function="level-members" level="[none:Known Country:nk]" />
+              <groupfilter function="member" level="[none:Known Country:nk]" member="%null%" />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Known Country:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" shelf="rows" />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+            <format attr="title" field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" scope="cols" class="0" value="Unique titles" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Known Country:nk]&gt;</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#172C42" fontname="Tableau Medium" fontsize="11">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+                <format attr="size" value="0.78" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Known Country:nk]</rows>
+        <cols>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]</cols>
+      </table>
+      <simple-id uuid="{DC8E43A9-EB27-554A-95BB-B7C141594769}" />
+    </worksheet>
+    <worksheet name="Genres · Ranked">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+            <column-instance column="[show_id]" name="[ctd:show_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" shelf="rows" />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+            <format attr="width" field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]" value="228" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+            <format attr="title" field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" scope="cols" class="0" value="Unique titles" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]&gt;</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#172C42" fontname="Tableau Medium" fontsize="11">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+                <format attr="size" value="0.78" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</rows>
+        <cols>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]</cols>
+      </table>
+      <simple-id uuid="{1770D171-1918-5FF9-97F1-C71F2C7AF572}" />
+    </worksheet>
+    <worksheet name="Content composition">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+            <column-instance column="[show_id]" name="[ctd:show_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]" direction="DESC" is-on-innermost-dimension="true" measure-to-sort-by="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" shelf="rows" />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="25" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="0" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+            <format attr="title" field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" scope="cols" class="0" value="Unique titles" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Bar" />
+            <encodings>
+              <color column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]" />
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]&gt;</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontcolor="#172C42" fontname="Tableau Medium" fontsize="11">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="false" />
+                <format attr="mark-labels-mode" value="all" />
+                <format attr="size" value="0.78" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</rows>
+        <cols>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]</cols>
+      </table>
+      <simple-id uuid="{B61AC648-4CD9-5D6C-88FD-8510CFD0C620}" />
+    </worksheet>
+    <worksheet name="Release cohorts">
+      <table>
+        <view>
+          <datasources>
+            <datasource caption="Historical catalog (Kaggle v5)" name="federated.0huarog0d1twv81eg3a8b0y6k1aj" />
+          </datasources>
+          <datasource-dependencies datasource="federated.0huarog0d1twv81eg3a8b0y6k1aj">
+            <column caption="Title ID" datatype="string" name="[show_id]" role="dimension" type="nominal" />
+            <column-instance column="[show_id]" name="[ctd:show_id:qk]" derivation="CountD" pivot="key" type="quantitative" />
+            <column caption="Release Year" datatype="integer" name="[release_year]" role="dimension" type="ordinal" />
+            <column-instance column="[release_year]" name="[none:release_year:ok]" derivation="None" pivot="key" type="ordinal" />
+            <column datatype="string" name="[Country]" role="dimension" type="nominal">
+        </column>
+            <column-instance column="[Country]" name="[none:Country:nk]" derivation="None" pivot="key" type="nominal" />
+            <column datatype="string" name="[Genre]" role="dimension" type="nominal" />
+            <column-instance column="[Genre]" name="[none:Genre:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Content type" datatype="string" name="[type]" role="dimension" type="nominal" />
+            <column-instance column="[type]" name="[none:type:nk]" derivation="None" pivot="key" type="nominal" />
+            <column caption="Selected cohort labels" datatype="integer" name="[Calculation_8927346621587201]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="IF COUNTD([show_id]) &gt; 0 AND (MIN([release_year]) = WINDOW_MIN(IF COUNTD([show_id]) &gt; 0 THEN MIN([release_year]) END) OR MIN([release_year]) = WINDOW_MAX(IF COUNTD([show_id]) &gt; 0 THEN MIN([release_year]) END) OR RANK_UNIQUE(COUNTD([show_id]), 'desc') = 1) THEN COUNTD([show_id]) END" />
+            </column>
+            <column-instance column="[Calculation_8927346621587201]" derivation="User" name="[usr:Calculation_8927346621587201:qk]" pivot="key" type="quantitative">
+              <table-calc ordering-type="Field" ordering-field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:release_year:ok]" />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <groupfilter function="level-members" level="[none:Country:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <groupfilter function="level-members" level="[none:Genre:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <groupfilter function="level-members" level="[none:type:nk]" user:ui-domain="database" user:ui-enumeration="all" user:ui-marker="enumerate" />
+          </filter>
+          <filter class="categorical" column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:release_year:ok]">
+            <groupfilter function="union" user:ui-domain="database" user:ui-enumeration="inclusive" user:ui-marker="enumerate">
+              <groupfilter function="member" level="[none:release_year:ok]" member="2010" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2011" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2012" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2013" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2014" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2015" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2016" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2017" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2018" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2019" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2020" />
+              <groupfilter function="member" level="[none:release_year:ok]" member="2021" />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]</column>
+            <column>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]</column>
+          </slices>
+          <aggregation value="true" />
+        </view>
+        <style>
+          <style-rule element="worksheet">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#172C42" />
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="pane">
+            <format attr="background-color" value="#FFFFFF" />
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="height" value="22" />
+          </style-rule>
+          <style-rule element="label">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11" />
+            <format attr="font-family" value="Tableau Regular" />
+            <format attr="color" value="#4B6278" />
+          </style-rule>
+          <style-rule element="gridline">
+            <format attr="stroke-size" value="1" />
+            <format attr="stroke-color" value="#DDE6EE" />
+          </style-rule>
+          <style-rule element="zeroline">
+            <format attr="line-visibility" value="off" />
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="line-visibility" value="off" />
+            <format attr="font-size" value="10" />
+            <format attr="color" value="#4B6278" />
+            <format attr="title" field="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]" scope="rows" class="0" value="Unique titles" />
+          </style-rule>
+          <style-rule element="worksheet">
+            <format attr="display-field-labels" scope="rows" value="false" />
+            <format attr="display-field-labels" scope="cols" value="false" />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id="0" selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto" />
+            </view>
+            <mark class="Line" />
+            <encodings>
+              <color column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]" />
+              <text column="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[usr:Calculation_8927346621587201:qk]" />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor="#122948" fontname="Tableau Bold" fontsize="12">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:release_year:ok]&gt;</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11"> · &lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]&gt;</run>
+                <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">
+&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]&gt; distinct titles</run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run fontname="Tableau Semibold" fontsize="10" fontcolor="#122948">&lt;[federated.0huarog0d1twv81eg3a8b0y6k1aj].[usr:Calculation_8927346621587201:qk]&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element="mark">
+                <format attr="color" value="#397D7C" />
+                <format attr="mark-labels-show" value="true" />
+                <format attr="mark-labels-cull" value="true" />
+                <format attr="mark-labels-mode" value="all" />
+                <format attr="mark-markers-mode" value="all" />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[ctd:show_id:qk]</rows>
+        <cols>[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:release_year:ok]</cols>
+      </table>
+      <simple-id uuid="{E233CB6D-61C3-5E02-90A7-A528D5D642A5}" />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="Streaming Catalog | Executive Overview" enable-sort-zone-taborder="true">
+      <style>
+        <style-rule element="dashboard">
+          <format attr="background-color" value="#F1F5F8" />
+        </style-rule>
+      </style>
+      <size maxheight="964" minheight="964" maxwidth="1320" minwidth="1320" sizing-mode="fixed" />
+      <zones>
+        <zone type-v2="layout-basic" id="1" x="0" y="0" w="100000" h="100000">
+          <zone x="0" y="0" w="100000" h="10062" id="2" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#FFFFFF" fontname="Tableau Bold" fontsize="29">  Streaming Catalog Analytics
+</run>
+              <run fontcolor="#DBEAFA" fontname="Tableau Medium" fontsize="10">    HISTORICAL SNAPSHOT  /  ADDED JAN 2008–SEP 2021  /  RELEASE YEARS 1925–2021</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#122948" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="12" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="11307" w="17424" h="5498" id="3" type-v2="filter" mode="checkdropdown" name="Total titles" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone x="20530" y="11307" w="17424" h="5498" id="4" type-v2="filter" mode="checkdropdown" name="Total titles" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone x="39242" y="11307" w="17424" h="5498" id="5" type-v2="filter" mode="checkdropdown" name="Total titles" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone x="58864" y="12033" w="39242" h="4357" id="6" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">Use the filters to focus all views on a country, genre or content type.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#F1F5F8" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="5" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="18154" w="22955" h="10892" id="7" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2727" y="19191" w="21136" h="2593" id="8" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Semibold" fontsize="11" fontalignment="1">TOTAL TITLES</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2727" y="21888" w="21136" h="6120" id="9" name="Total titles" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="26288" y="18154" w="22955" h="10892" id="10" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="27197" y="19191" w="21136" h="2593" id="11" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Semibold" fontsize="11" fontalignment="1">MOVIES</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="27197" y="21888" w="21136" h="6120" id="12" name="Movies" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="50758" y="18154" w="22955" h="10892" id="13" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="51667" y="19191" w="21136" h="2593" id="14" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Semibold" fontsize="11" fontalignment="1">TV SHOWS</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="51667" y="21888" w="21136" h="6120" id="15" name="TV shows" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="75227" y="18154" w="22955" h="10892" id="16" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="76136" y="19191" w="21136" h="2593" id="17" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Semibold" fontsize="11" fontalignment="1">COUNTRIES REPRESENTED</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="76136" y="21888" w="21136" h="6120" id="18" name="Countries represented" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#E7EFF5" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="30602" w="47348" h="30913" id="19" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="31743" w="45000" h="2801" id="20" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Bold" fontsize="17" fontalignment="0">Countries by title count</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="34544" w="45000" h="1867" id="34" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="10" fontalignment="0">Attribution tags can overlap across countries.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="36826" w="45000" h="23237" id="21" name="Countries · Ranked" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="50758" y="30602" w="47348" h="30913" id="22" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="51894" y="31743" w="45000" h="2801" id="23" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Bold" fontsize="17" fontalignment="0">Genres by title count</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="51894" y="34544" w="45000" h="1867" id="35" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="10" fontalignment="0">A title can belong to multiple genres.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="51894" y="36826" w="45000" h="23237" id="24" name="Genres · Ranked" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="63071" w="27955" h="21266" id="25" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="64212" w="25606" h="2801" id="26" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Bold" fontsize="17" fontalignment="0">Content composition</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="67013" w="25606" h="1867" id="36" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="10" fontalignment="0">Distinct titles by format.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="2955" y="69295" w="25682" h="13693" id="27" name="Content composition" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="30985" y="63071" w="67121" h="21266" id="28" type-v2="empty">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="32121" y="64212" w="41061" h="2801" id="29" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Bold" fontsize="17" fontalignment="0">Release-year cohorts</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="32121" y="67013" w="41061" h="1867" id="37" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="10" fontalignment="0">2010–2021 · release year of titles in the snapshot.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="77576" y="64419" w="18561" h="3942" id="30" name="Release cohorts" type-v2="color" pane-specification-id="0" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]" leg-item-layout="horz" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="32121" y="69087" w="64848" h="14108" id="31" name="Release cohorts" show-title="false">
+            <zone-style>
+              <format attr="background-color" value="#FFFFFF" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="0" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="85788" w="96288" h="8714" id="32" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#122948" fontname="Tableau Bold" fontsize="15">Executive insights  ·  full snapshot
+</run>
+              <run fontcolor="#172C42" fontname="Tableau Medium" fontsize="11">Movies account for 69.6% of titles. The United States is the leading country tag (3,690 titles).
+</run>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="11">The 2021 release cohort includes 315 TV shows and 277 movies. The snapshot ends in September 2021.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#E1EDF2" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="8" />
+            </zone-style>
+          </zone>
+          <zone x="1818" y="95851" w="96288" h="3734" id="33" type-v2="text">
+            <formatted-text>
+              <run fontcolor="#4B6278" fontname="Tableau Regular" fontsize="10">Source: Netflix Movies and TV Shows · Kaggle v5 · CC0 as listed. Metrics count unique title IDs. Country KPI excludes missing tags.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr="background-color" value="#F1F5F8" />
+              <format attr="border-style" value="none" />
+              <format attr="border-width" value="0" />
+              <format attr="margin" value="3" />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{D954534E-AFDF-581C-A01E-FEC2948DEC16}" />
+    </dashboard>
+  </dashboards>
+  <windows>
+    <window class="worksheet" name="Total titles">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+        <edge name="left">
+          <strip size="180">
+            <card type="filter" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Country:nk]" mode="checkdropdown" />
+            <card type="filter" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:Genre:nk]" mode="checkdropdown" />
+            <card type="filter" param="[federated.0huarog0d1twv81eg3a8b0y6k1aj].[none:type:nk]" mode="checkdropdown" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{E2193339-8918-5366-BB64-F07C3E5A58FC}" />
+    </window>
+    <window class="worksheet" name="Movies">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{4306A721-CE63-5C05-BB04-CF2E502F9C10}" />
+    </window>
+    <window class="worksheet" name="TV shows">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{A09F88F6-7454-59F9-A2A1-87A42831403D}" />
+    </window>
+    <window class="worksheet" name="Countries represented">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{53CDD146-96F8-575D-B244-0E09D17CEE27}" />
+    </window>
+    <window class="worksheet" name="Countries · Ranked">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{D5AC7BD9-9C90-5F92-A8CA-9EBF12C5B2F6}" />
+    </window>
+    <window class="worksheet" name="Genres · Ranked">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{BFFBEB0C-6323-5B2B-8D91-84FC2D672856}" />
+    </window>
+    <window class="worksheet" name="Content composition">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{17F07B03-E7F1-5594-920D-6B5D7EAA12B1}" />
+    </window>
+    <window class="worksheet" name="Release cohorts">
+      <cards>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns" />
+          </strip>
+          <strip size="2147483647">
+            <card type="rows" />
+          </strip>
+          <strip size="2147483647">
+            <card type="title" />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid="{BDCB3D4E-7EDF-530D-BD70-39881432B410}" />
+    </window>
+    <window class="dashboard" name="Streaming Catalog | Executive Overview" maximized="true">
+      <viewpoints>
+        <viewpoint name="Total titles">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Movies">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="TV shows">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Countries represented">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Countries · Ranked">
+          <zoom type="fit-width" />
+        </viewpoint>
+        <viewpoint name="Genres · Ranked">
+          <zoom type="fit-width" />
+        </viewpoint>
+        <viewpoint name="Content composition">
+          <zoom type="entire-view" />
+        </viewpoint>
+        <viewpoint name="Release cohorts">
+          <zoom type="entire-view" />
+        </viewpoint>
+      </viewpoints>
+      <active id="-1" />
+      <simple-id uuid="{2F1E3C0C-4D03-58C1-BF9B-E2BA134B2295}" />
+    </window>
+  </windows>
+</workbook>
